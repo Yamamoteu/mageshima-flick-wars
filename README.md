@@ -4,4 +4,4 @@
 
 - あそぶ：https://yamamoteu.github.io/mageshima-flick-wars/
 - この版は サーバーなし。ランキング・なまえの 登録は おやすみ中で、記録は 各スマホの 中だけに のこります。
-- `parts/` は 公開用の ファイルを 小分けに したもの。`main` に 送ると、GitHub Actions が つなげて GitHub Pages に 出します。
+- ここに あるのは ビルドした 公開用の ファイルだけ（`npm run build:static` の dist-static）。
